@@ -15,9 +15,9 @@ const bcrypt     = require('bcryptjs');
 const jwt        = require('jsonwebtoken');
 
 const app  = express();
-const PORT = 5000;
-const JWT_SECRET  = 'prescripto_secret_key_change_in_production';
-const MONGO_URI   = 'mongodb://localhost:27017/prescripto';
+const PORT = process.env.PORT || 5000;
+const JWT_SECRET = process.env.JWT_SECRET || 'prescripto_secret_key';
+const MONGO_URI = process.env.MONGO_URI || 'mongodb://localhost:27017/prescripto';
 
 app.use(cors({ origin: "*" }));
 app.use(express.json());
