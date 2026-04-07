@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Displaying Output</title>
+</head>
+<body>
+    <h1>Different Ways to Display Output</h1>
+
+    <!-- 1. Display using HTML -->
+    <p>This is displayed using HTML directly on the page.</p>
+
+    <!-- 2. Display using JavaScript alert -->
+    <button onclick="showAlert()">Click for Alert</button>
+
+    <!-- 3. Display using JavaScript document.write -->
+    <button onclick="writeOutput()">Click for Document Write</button>
+
+    <!-- 4. Display using console.log -->
+    <button onclick="logOutput()">Click for Console Log</button>
+
+    <script>
+        // JavaScript functions for output
+
+        // 2. Alert
+        function showAlert() {
+            alert("This is an alert output!");
+        }
+
+        // 3. Document.write
+        function writeOutput() {
+            document.write("This is output using document.write()");
+        }
+
+        // 4. Console.log
+        function logOutput() {
+            console.log("This is output in the console!");
+            alert("Check console (F12) to see the output");
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Selector Basics</title>
+    <style>
+        /* SIMPLE SELECTORS */
+        p {
+            color: blue;  /* all paragraphs blue */
+        }
+
+        .highlight {
+            background-color: yellow; /* class selector */
+        }
+
+        #special {
+            color: red; /* id selector */
+        }
+
+        /* COMBINATOR SELECTORS */
+        p span {
+            color: green; /* span inside p */
+        }
+       
+            
+        
+        h2 + p {
+            font-style: italic; /* paragraph immediately after h2 */
+        }
+        h1 ~ p{
+            font-weight: bold;
+        }
+       
+    </style>
+</head>
+<body>
+    <h1>CSS Selector Example</h1>
+
+    <p>This is a normal paragraph.</p>
+    <p class="highlight">This paragraph is highlighted using class.</p>
+    <p id="special">This paragraph has an ID selector.</p>
+
+    <h2>Adjacent sibling example</h2>
+    <p>This paragraph comes immediately after h2 and is italic.</p>
+
+    <p>Paragraph with a <span>green span</span> inside.</p>
+</body>
+</html>

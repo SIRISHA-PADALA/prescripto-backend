@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Combination Selectors</title>
+    <style>
+        
+        div p {
+            color: red;
+        }
+
+        
+        div > span {
+            color: blue;
+            font-weight: bold;
+        }
+
+       
+        h1 + p {
+            color: rgba(13, 249, 36, 0.918);
+        }
+
+        
+        h2 ~ p {
+            background-color: aqua;
+            color: rgba(255, 0, 132, 0.916);
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Combination Selectors Example</h1>
+
+    <p>This paragraph is adjacent sibling</p>
+
+    <h2>combination selectors</h2>
+
+    <p>This paragraph is general sibling</p>
+
+    <div>
+        <p>Paragraph inside div (descendant)</p>
+
+        <span>Direct child span</span>
+
+        <div>
+            <p>Nested paragraph (descendant)</p>
+        </div>
+    </div>
+
+</body>
+</html>
